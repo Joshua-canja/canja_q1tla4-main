@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: url(background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+
+.asteroid {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    top: 10%;
+    left: 0%;
+    animation: translate 10s linear infinite;
+}
+
+.planet {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    top: 20%;
+    left: 70%;
+    animation: expand 3s ease-in-out infinite alternate;
+}
+
+.blackhole {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    top: 10%;
+    left: 10%;
+    animation: skew 4s ease-in-out infinite alternate;
+}
+
+.galaxy {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    top: 55%;
+    left: 65%;
+    animation: rotate 6s linear infinite;
+}
+
+.planet2 {
+    position: absolute;
+    width: 140px;
+    height: 140px;
+    top: 35%;
+    left: 40%;
+    animation: shrink 3s ease-in-out infinite alternate;
+}
+
+.marojet {
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    top: 75%;
+    right: -10px;
+    animation: translateMarojet 12s linear infinite;
+}
+
+@keyframes translate {
+    0%   { transform: translate(0, 0); }
+    100% { transform: translate(120vw, 100vh); }
+}
+
+@keyframes translateMarojet {
+    0%   { transform: translate(0, 0); }
+    100% { transform: translate(-130vw, 0); }
+}
+
+@keyframes expand {
+    from { transform: scale(1); }
+    to   { transform: scale(1.5); }
+}
+
+@keyframes skew {
+    0%   { transform: skewX(0deg); }
+    50%  { transform: skewX(20deg); }
+    100% { transform: skewX(0deg); }
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+@keyframes shrink {
+    from { transform: scale(1); }
+    to   { transform: scale(0.5); }
+}
